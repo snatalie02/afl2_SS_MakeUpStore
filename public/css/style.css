@@ -1,0 +1,63 @@
+
+body { 
+  background-color: #fff6fb;
+  font-family: 'Poppins', Arial, sans-serif;
+  color: #333;
+}
+
+/* navbar */
+.navbar {
+  background-color: #ffe6f2 !important;
+}
+
+.navbar .nav-link {
+  color: #5a005a !important;
+  font-weight: 500;
+}
+
+.navbar .nav-link:hover {
+  color: #b30059 !important;
+}
+
+.navbar-brand {
+  color: #b30059 ;
+  font-weight: 700;
+}
+
+/* text */
+h1, h2, h3, h4 {
+  color: #b30059;
+}
+
+/* cards */
+.card {
+  border: none;
+  border-radius: 15px;
+  background-color: #fff;
+  transition: transform 0.2s ease; /* animation speed gradually accelerates and decelerates */
+}
+
+.card:hover {
+  transform: scale(1.03); /* enlarges the card slightly (3% bigger) */
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #b30059;
+  border-color: #b30059;
+} 
+
+.btn-primary:hover {
+  background-color: #8b003f;
+  border-color: #8b003f;
+}
+
+/* Review list */
+.list-group-item {
+  border: none;
+  background-color: #fff;
+}
+
+.list-group-item:hover {
+  background-color: #fdf1f7;
+}
